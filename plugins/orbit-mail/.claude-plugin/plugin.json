@@ -1,0 +1,12 @@
+{
+  "name": "orbit-mail",
+  "displayName": "Orbit for Mac",
+  "version": "1.0.0",
+  "description": "A skill for finding Gmail and Outlook mail and preparing replies through the Orbit app for Mac. Needs Orbit, free to try for 7 days.",
+  "author": { "name": "Dearnode, Inc.", "email": "support@orbitformac.com", "url": "https://orbitformac.com" },
+  "homepage": "https://orbitformac.com",
+  "repository": "https://github.com/andrew-kwak/orbit-gmail-outlook-mcp",
+  "icon": "./assets/icon.png",
+  "license": "MIT",
+  "keywords": ["gmail", "outlook", "email", "mcp", "mac", "multiple-accounts", "drafts"]
+}

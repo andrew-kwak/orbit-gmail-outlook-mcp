@@ -1,0 +1,12 @@
+{
+  "name": "orbit-for-mac",
+  "description": "Gmail and Outlook on your Mac, for Claude, through the Orbit app",
+  "owner": { "name": "Dearnode, Inc.", "email": "support@orbitformac.com" },
+  "plugins": [
+    {
+      "name": "orbit-mail",
+      "source": "./plugins/orbit-mail",
+      "description": "A skill for finding Gmail and Outlook mail and preparing replies through the Orbit app for Mac"
+    }
+  ]
+}
