@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.andrew-kwak/orbit-gmail-outlook-mcp",
+  "title": "Orbit for Mac, Gmail and Outlook",
+  "description": "Search your Gmail and Outlook accounts and prepare replies through the Orbit app for Mac.",
+  "version": "0.3.4",
+  "websiteUrl": "https://orbitformac.com",
+  "repository": { "url": "https://github.com/andrew-kwak/orbit-gmail-outlook-mcp", "source": "github" },
+  "icons": [{ "src": "https://orbitformac.com/assets/brand/orbit-app-256.png", "mimeType": "image/png", "sizes": ["256x256"] }],
+  "packages": [{
+    "registryType": "mcpb",
+    "identifier": "https://github.com/andrew-kwak/orbit-gmail-outlook-mcp/releases/download/v0.3.4/Orbit.mcpb",
+    "fileSha256": "72dc504d171591fbb004daaf8885cdc937bba21d9602ca73f35942b6e2f6073d",
+    "transport": { "type": "stdio" },
+    "environmentVariables": [{ "name": "ORBIT_AGENT_KEY", "description": "The key Orbit makes when you connect an app in Settings, AI and usage, Agents.", "isRequired": true, "isSecret": true }]
+  }]
+}

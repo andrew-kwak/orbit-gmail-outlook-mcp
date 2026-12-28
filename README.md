@@ -80,4 +80,4 @@ Still stuck? Write to support@orbitformac.com or open an issue. Please leave pri
 
 ## License
 
-The files in this repository are under the [MIT license](LICENSE). The Orbit app is a separate commercial product with its own [terms](https://orbitformac.com/terms).
+The files in this repository are under the [MIT license](LICENSE). The Orbit.mcpb file on the Releases page is part of the Orbit app and is not under MIT. The Orbit app is a separate commercial product with its own [terms](https://orbitformac.com/terms).
