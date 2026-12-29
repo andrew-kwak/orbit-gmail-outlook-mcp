@@ -80,6 +80,12 @@ You can pause or remove an app at any time under **Agent keys** in Orbit.
 
 Still stuck? Write to support@orbitformac.com or open an issue. Please leave private mail out of issues.
 
+## On Glama
+
+[![orbit-gmail-outlook-mcp MCP server](https://glama.ai/mcp/servers/andrew-kwak/orbit-gmail-outlook-mcp/badges/score.svg)](https://glama.ai/mcp/servers/andrew-kwak/orbit-gmail-outlook-mcp)
+
+You can look through the server's tools on its [Glama page](https://glama.ai/mcp/servers/andrew-kwak/orbit-gmail-outlook-mcp). To use it, you need the Orbit app on a Mac.
+
 ## License
 
 The files in this repository are under the [MIT license](LICENSE). The Orbit.mcpb file on the Releases page is part of the Orbit app and is not under MIT. The Orbit app is a separate commercial product with its own [terms](https://orbitformac.com/terms).
