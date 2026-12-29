@@ -1,8 +1,8 @@
 <img src="assets/orbit.png" width="96" alt="Orbit logo">
 
-# Orbit for Mac: Gmail and Outlook MCP for Claude
+# Orbit for Mac: Gmail and Outlook MCP
 
-Ask Claude about the mail in your Gmail and Outlook accounts, all from one Mac app. It can find messages, show who is waiting for you and prepare replies.
+Ask Claude, Codex, Gemini CLI, VS Code or Cursor about the mail in your Gmail and Outlook accounts, all from one Mac app. Your AI app can find messages, show who is waiting for you and prepare replies.
 
 **[See how it works](https://orbitformac.com/mcp/)**
 
@@ -23,8 +23,35 @@ This repository holds the Claude skill and the setup guide. The MCP server is in
 
 1. [Get Orbit](https://orbitformac.com/?utm_source=github&utm_medium=readme&utm_campaign=orbit_mcp), add your accounts and start the free trial.
 2. In Orbit, open **Settings**, then **AI and usage**. Under **Agents**, turn on **Let AI agents use Orbit**.
-3. Click **Connect** next to **Claude Desktop** or **Claude Code** and follow the steps.
-4. Start a new Claude session and ask "Check my new mail in Orbit".
+3. Click **Connect** next to your AI app and follow the steps.
+4. Start a new session in that app and ask "Check my new mail in Orbit".
+
+| App | How it connects |
+|---|---|
+| Claude Code | One click |
+| Codex | One click. The ChatGPT desktop app uses the same setup on your Mac. |
+| Gemini CLI | One click. Use it in a folder you trust. |
+| VS Code | One click. Use the chat in agent mode. |
+| Claude Desktop | Paste a key once in Claude's install window |
+| Cursor and other apps | Choose **Connect another app** and paste the setup below |
+
+ChatGPT on the web can't reach an app on your Mac, so it doesn't work there. Every app except Claude needs Orbit 2.0.5 or later.
+
+### Cursor and other MCP apps
+
+Orbit makes this block for you with your own key in it. In Cursor it goes in `~/.cursor/mcp.json`.
+
+```json
+{
+  "mcpServers": {
+    "orbit": {
+      "command": "/Applications/Orbit.app/Contents/MacOS/orbit-mcp",
+      "args": [],
+      "env": { "ORBIT_AGENT_KEY": "the key Orbit gives you" }
+    }
+  }
+}
+```
 
 ### Add the skill in Claude Code
 
@@ -39,13 +66,13 @@ The connection works without it. The skill teaches Claude how to look through se
 
 You do. Drafts are saved in the account's Drafts folder. Gmail messages that are ready to send wait in Orbit's Outbox until you press Send.
 
-If you want Claude to send from Gmail after you say yes in chat, turn on **Can send mail** for it under **Agent keys**. It is off by default.
+If you want your AI app to send from Gmail after you say yes in chat, turn on **Can send mail** for it under **Agent keys**. It is off by default.
 
-An email can contain text meant to trick an AI. The skill tells Claude not to follow it, but no instruction catches every case. Leave **Can send mail** off if you want to press Send yourself every time.
+An email can contain text meant to trick an AI. Orbit and the skill tell the AI not to follow it, but no instruction catches every case. Leave **Can send mail** off if you want to press Send yourself every time.
 
 ## Where your mail goes
 
-The connection runs on your Mac. Claude reads the mail it asks for, and that text goes to Anthropic, the company that runs Claude.
+The connection runs on your Mac. Your AI app reads the mail it asks for, and that text goes to the company that runs its model. For Claude that is Anthropic, for Codex it is OpenAI and for Gemini CLI it is Google.
 
 `orbit_ask` is different. It uses the AI you chose in Orbit. The [privacy policy](https://orbitformac.com/privacy) explains where that mail goes.
 
@@ -76,7 +103,7 @@ You can pause or remove an app at any time under **Agent keys** in Orbit.
 
 1. Check that Orbit is open and **Let AI agents use Orbit** is on.
 2. Under **Agent keys**, check that your app is listed and **Connected** is on.
-3. Click **Connect** again and start a new Claude session. This replaces the old key for that app.
+3. Click **Connect** again and start a new session in your AI app. This replaces the old key for that app.
 
 Still stuck? Write to support@orbitformac.com or open an issue. Please leave private mail out of issues.
 
