@@ -1,11 +1,15 @@
 {
   "name": "orbit-mail",
   "displayName": "Orbit for Mac",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "A skill for finding Gmail and Outlook mail and preparing replies through the Orbit app for Mac. Needs Orbit, free to try for 7 days.",
   "author": { "name": "Dearnode, Inc.", "email": "support@orbitformac.com", "url": "https://orbitformac.com" },
   "homepage": "https://orbitformac.com",
   "repository": "https://github.com/andrew-kwak/orbit-gmail-outlook-mcp",
+  "documentationUrl": "https://orbitformac.com/help/connect-claude",
+  "supportUrl": "https://orbitformac.com/help/contact",
+  "privacyPolicyUrl": "https://orbitformac.com/privacy",
+  "termsOfServiceUrl": "https://orbitformac.com/terms",
   "icon": "./.claude-plugin/icon.png",
   "license": "MIT",
   "keywords": ["gmail", "outlook", "email", "mcp", "mac", "multiple-accounts", "drafts"]
