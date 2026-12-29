@@ -4,6 +4,8 @@
 
 Ask Claude about the mail in your Gmail and Outlook accounts, all from one Mac app. It can find messages, show who is waiting for you and prepare replies.
 
+**[See how it works](https://orbitformac.com/mcp/)**
+
 **You need the [Orbit app](https://orbitformac.com/?utm_source=github&utm_medium=readme&utm_campaign=orbit_mcp) with Orbit Pro.** Pro is free for 7 days with no card, then $12 a month. The $89 Orbit license alone does not include this connection. Orbit runs on macOS 14 or later with Apple silicon.
 
 This repository holds the Claude skill and the setup guide. The MCP server is inside the Orbit app, which is closed source.
